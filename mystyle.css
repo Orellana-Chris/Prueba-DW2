@@ -1,0 +1,173 @@
+@charset "UTF-8";
+
+:root {
+  --color-general: #383838;
+  --color-titulos: #222;
+  --fondo-negro: #262728;
+  --fondo-rosado: #fee9da;
+  --color-gris: #c6c6c6;
+  --font-contenido: 'Didact Gothic', sans-serif;
+  --font-titulos: 'Poppins', sans-serif;
+}
+
+.hero {
+  background-color: var(--fondo-negro);
+  color: white;
+}
+.hero-text {
+  padding-right: 50px;
+	padding-left: 30px;
+}
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+.hero-text p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+.hero-img img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+@media (max-width: 991px) {
+  .hero-text {
+    padding-right: 0;
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+}
+
+.trendy-text, .product-text {
+  padding: 0 40px;
+}
+.trendy-img img, .product-img img {
+  width: 100%;
+  height: auto;
+}
+
+.btn-link-hero {
+  display: inline-block;
+  padding: 12px 25px;
+  border: none;
+  color: white;
+  text-decoration: none;
+  font-family: var(--font-titulos);
+  font-weight: 700;
+  transition: all 0.3s ease;
+  background-color: transparent;
+}
+
+.btn-link-hero:hover {
+  background-color: text-replace;
+  color: var(--fondo-rosado);
+}
+.btn-link {
+  display: inline-block;
+  padding: 12px 25px;
+  border: none;
+  color: var(--color-gris);
+  text-decoration: none;
+  font-family: var(--font-titulos);
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+.btn-link:hover {
+  background-color: transparent;
+  color: var(--color-titulos);
+}
+
+.testimonials {
+	background-color: var(--fondo-rosado);
+}
+
+.testimonial-img img {
+	width: 300px;
+	height: 100px;
+	object-fit: cover;
+	display: block;
+}
+
+.testimonials blockquote {
+	font-size: 1.1rem;
+	font-style: italic;
+	line-height: 1.4;
+	margin-bottom: 5px;
+}
+
+.testimonials p {
+	font-size: 0.9rem;
+	font-weight: bold;
+	color: var(--color-titulos);
+	margin-bottom: 0;
+}
+
+footer {
+  background-color: var(--fondo-negro);
+  color: white;
+}
+footer h4 {
+  color: white;
+  font-family: var(--font-titulos);
+}
+.social-icons a {
+  color: white;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+.social-icons a:hover {
+  color: var(--fondo-rosado);
+}
+
+
+.service-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  box-shadow: 0 6px 18px rgba(0,0,0,.08);
+}
+
+.service-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  transition: background .25s ease;
+}
+
+.service-card span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-family: var(--font-titulos);
+  font-weight: 600;
+  font-size: 1rem;
+  z-index: 2;
+}
+
+.service-card:hover::after {
+  background: rgba(0,0,0,0.65);
+}
+
+.srv-haircut  { background-image: url("img/Service-1.jpg"); }
+.srv-hairspa  { background-image: url("img/Service-2.jpg"); }
+.srv-facial   { background-image: url("img/Service-3.jpg"); }
+.srv-makeover { background-image: url("img/Service-4.jpg"); }
+.srv-massage  { background-image: url("img/Service-5.jpg"); }
+.srv-bridal   { background-image: url("img/Service-6.jpg"); }
+.srv-groom    { background-image: url("img/Service-7.jpg"); }
+.srv-stylist  { background-image: url("img/Service-8.jpg"); }
